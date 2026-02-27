@@ -1,0 +1,14 @@
+Payment Pages
+Take your store instantly with zero coding. Accept international & domestic payments
+
+Payment Buttons
+Create. Copy & Collect with Payment Button. Collect one-time or subscription payments & more
+
+Subscriptions
+Subscription plan with automated recurring transactions on various payment modes.
+
+Route 
+Split incoming payments automatically to vendor's accounts, manage marketplace money flaw...
+
+Smart Collect
+Automatically reconcile incoming NEFT , RTGS, IMPS, UPI payments using Virtual Accounts & UPI IDs.
